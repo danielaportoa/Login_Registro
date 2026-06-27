@@ -1,6 +1,6 @@
 # Login y Registro 
 
-Este proyecto consiste en un sistema de autenticación web robusto e independiente desarrollado en **Java** 
+Sistema de autenticación web robusto e independiente desarrollado en **Java** 
 utilizando el framework **Spring Boot** y arquitectura **MVC (Modelo-Vista-Controlador)**.
 La aplicación centraliza tanto el registro de nuevos usuarios como el inicio de sesión en un único portal unificado, 
 implementando encriptación criptográfica irreversible, validaciones avanzadas en el servidor 
